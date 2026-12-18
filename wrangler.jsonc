@@ -1,14 +1,10 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "datingpool-ca",
-  "main": ".open-next/worker.js",
   "compatibility_date": "2026-04-14",
-  "compatibility_flags": ["nodejs_compat"],
   "assets": {
-    "directory": ".open-next/assets",
-    "binding": "ASSETS"
-  },
-  "observability": {
-    "enabled": true
+    "directory": "./dist-v2",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
   }
 }
